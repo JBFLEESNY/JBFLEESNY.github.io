@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T14:17:27+00:00",
+ "updatedAt": "2026-11-29T14:21:05+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1421,7 +1421,7 @@
    "gameType": 2,
    "gameDate": "2026-11-28",
    "startTimeUTC": "2026-11-29T00:30:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "Xfinity Mobile Arena"
    },
@@ -1445,7 +1445,7 @@
     "commonName": {
      "default": "Flyers"
     },
-    "score": null
+    "score": 1
    },
    "awayTeam": {
     "abbrev": "NYI",
@@ -1455,9 +1455,11 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 2
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020438,
