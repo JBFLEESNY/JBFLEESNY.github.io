@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T14:21:05+00:00",
+ "updatedAt": "2026-12-01T23:57:51+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1467,7 +1467,7 @@
    "gameType": 2,
    "gameDate": "2026-12-01",
    "startTimeUTC": "2026-12-02T00:00:00Z",
-   "gameState": "FUT",
+   "gameState": "PRE",
    "venue": {
     "default": "UBS Arena"
    },
