@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T23:57:51+00:00",
+ "updatedAt": "2026-12-03T05:10:14+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1467,7 +1467,7 @@
    "gameType": 2,
    "gameDate": "2026-12-01",
    "startTimeUTC": "2026-12-02T00:00:00Z",
-   "gameState": "PRE",
+   "gameState": "OFF",
    "venue": {
     "default": "UBS Arena"
    },
@@ -1491,7 +1491,7 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 3
    },
    "awayTeam": {
     "abbrev": "FLA",
@@ -1501,9 +1501,11 @@
     "commonName": {
      "default": "Panthers"
     },
-    "score": null
+    "score": 6
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020452,
