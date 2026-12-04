@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:10:14+00:00",
+ "updatedAt": "2026-12-04T06:01:55+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1513,7 +1513,7 @@
    "gameType": 2,
    "gameDate": "2026-12-03",
    "startTimeUTC": "2026-12-04T00:30:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "Xfinity Mobile Arena"
    },
@@ -1547,7 +1547,7 @@
     "commonName": {
      "default": "Flyers"
     },
-    "score": null
+    "score": 2
    },
    "awayTeam": {
     "abbrev": "NYI",
@@ -1557,9 +1557,11 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 3
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020460,
@@ -1572,6 +1574,11 @@
     "default": "UBS Arena"
    },
    "tvBroadcasts": [
+    {
+     "market": "N",
+     "countryCode": "CA",
+     "network": "SN+"
+    },
     {
      "market": "N",
      "countryCode": "CA",
