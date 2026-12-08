@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:27:23+00:00",
+ "updatedAt": "2026-12-08T16:49:37+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1625,7 +1625,7 @@
    "gameType": 2,
    "gameDate": "2026-12-07",
    "startTimeUTC": "2026-12-07T18:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "UBS Arena"
    },
@@ -1659,7 +1659,7 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 1
    },
    "awayTeam": {
     "abbrev": "COL",
@@ -1669,9 +1669,11 @@
     "commonName": {
      "default": "Avalanche"
     },
-    "score": null
+    "score": 2
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   }
   },
   {
    "id": 2026020504,
