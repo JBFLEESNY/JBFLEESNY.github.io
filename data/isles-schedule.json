@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:49:37+00:00",
+ "updatedAt": "2026-12-09T19:03:29+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -2738,11 +2738,6 @@
      "market": "N",
      "countryCode": "US",
      "network": "HBO MAX"
-    },
-    {
-     "market": "N",
-     "countryCode": "CA",
-     "network": "SN+"
     }
    ],
    "homeTeam": {
