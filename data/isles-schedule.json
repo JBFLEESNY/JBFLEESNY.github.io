@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T19:03:29+00:00",
+ "updatedAt": "2026-12-11T22:03:47+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1681,7 +1681,7 @@
    "gameType": 2,
    "gameDate": "2026-12-10",
    "startTimeUTC": "2026-12-11T00:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "UBS Arena"
    },
@@ -1705,7 +1705,7 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 2
    },
    "awayTeam": {
     "abbrev": "CGY",
@@ -1715,9 +1715,11 @@
     "commonName": {
      "default": "Flames"
     },
-    "score": null
+    "score": 3
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020512,
