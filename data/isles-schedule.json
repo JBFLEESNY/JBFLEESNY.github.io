@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:03:47+00:00",
+ "updatedAt": "2026-12-12T20:50:00+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1727,7 +1727,7 @@
    "gameType": 2,
    "gameDate": "2026-12-11",
    "startTimeUTC": "2026-12-12T00:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "Lenovo Center"
    },
@@ -1761,7 +1761,7 @@
     "commonName": {
      "default": "Hurricanes"
     },
-    "score": null
+    "score": 3
    },
    "awayTeam": {
     "abbrev": "NYI",
@@ -1771,9 +1771,11 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 2
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT"
+   }
   },
   {
    "id": 2026020545,
