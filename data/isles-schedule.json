@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:44:52+00:00",
+ "updatedAt": "2026-12-19T10:51:13+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1890,7 +1890,7 @@
    "gameType": 2,
    "gameDate": "2026-12-18",
    "startTimeUTC": "2026-12-19T03:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "T-Mobile Arena"
    },
@@ -1919,7 +1919,7 @@
     "commonName": {
      "default": "Golden Knights"
     },
-    "score": null
+    "score": 2
    },
    "awayTeam": {
     "abbrev": "NYI",
@@ -1929,9 +1929,11 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 3
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT"
+   }
   },
   {
    "id": 2026020582,
@@ -2825,6 +2827,11 @@
     "default": "Amerant Bank Arena"
    },
    "tvBroadcasts": [
+    {
+     "market": "N",
+     "countryCode": "US",
+     "network": "ESPN+"
+    },
     {
      "market": "N",
      "countryCode": "CA",
