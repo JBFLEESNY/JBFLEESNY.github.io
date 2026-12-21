@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:51:13+00:00",
+ "updatedAt": "2026-12-21T13:09:06+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1941,7 +1941,7 @@
    "gameType": 2,
    "gameDate": "2026-12-20",
    "startTimeUTC": "2026-12-21T00:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "UBS Arena"
    },
@@ -1965,7 +1965,7 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 4
    },
    "awayTeam": {
     "abbrev": "NYR",
@@ -1975,9 +1975,11 @@
     "commonName": {
      "default": "Rangers"
     },
-    "score": null
+    "score": 3
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "OT"
+   }
   },
   {
    "id": 2026020591,
