@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T13:09:06+00:00",
+ "updatedAt": "2026-12-23T12:25:39+00:00",
  "games": [
   {
    "id": 2026010008,
@@ -1987,7 +1987,7 @@
    "gameType": 2,
    "gameDate": "2026-12-22",
    "startTimeUTC": "2026-12-23T00:00:00Z",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "venue": {
     "default": "UBS Arena"
    },
@@ -2011,7 +2011,7 @@
     "commonName": {
      "default": "Islanders"
     },
-    "score": null
+    "score": 5
    },
    "awayTeam": {
     "abbrev": "BOS",
@@ -2021,9 +2021,11 @@
     "commonName": {
      "default": "Bruins"
     },
-    "score": null
+    "score": 2
    },
-   "gameOutcome": null
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   }
   },
   {
    "id": 2026020602,
@@ -2594,6 +2596,11 @@
     "default": "Capital One Arena"
    },
    "tvBroadcasts": [
+    {
+     "market": "N",
+     "countryCode": "US",
+     "network": "NHLN"
+    },
     {
      "market": "N",
      "countryCode": "CA",
