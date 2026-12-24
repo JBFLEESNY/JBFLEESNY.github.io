@@ -1,9 +1,5 @@
 // Halloween Mode: a vintage-postcard theme layered on top of the normal site.
-// The <head> script in index.html sets data-theme before first paint; this file
-// wires the toggle and adds/removes the decorations.
-
-const STORAGE_KEY = "halloweenMode";
-const root = document.documentElement;
+// Loaded by holidays.js when Halloween is shown in holidays.config.js.
 
 const SPRITE = `
 <svg xmlns="http://www.w3.org/2000/svg" class="hw-sprite" aria-hidden="true" focusable="false">
@@ -133,46 +129,13 @@ function addDecorations() {
   document.body.append(decor("div", "hw-sky", useSymbol("hw-bat", "hw-bat")));
 }
 
-function swapText(isHalloween) {
-  document.querySelectorAll("[data-halloween-text]").forEach((el) => {
-    if (el.dataset.defaultText === undefined) {
-      el.dataset.defaultText = el.textContent.trim();
-    }
-    el.textContent = isHalloween ? el.dataset.halloweenText : el.dataset.defaultText;
-  });
-}
+document.body.insertAdjacentHTML("afterbegin", SPRITE);
 
-function applyTheme(isHalloween) {
-  if (isHalloween) {
-    root.dataset.theme = "halloween";
-  } else {
-    delete root.dataset.theme;
-  }
-  document.querySelectorAll("[data-hw-decor]").forEach((el) => el.remove());
-  if (isHalloween) addDecorations();
-  swapText(isHalloween);
-
-  const toggle = document.getElementById("halloween-toggle");
-  toggle?.setAttribute("aria-pressed", String(isHalloween));
-}
-
-function init() {
-  document.body.insertAdjacentHTML("afterbegin", SPRITE);
-  applyTheme(root.dataset.theme === "halloween");
-
-  document.getElementById("halloween-toggle")?.addEventListener("click", () => {
-    const next = root.dataset.theme !== "halloween";
-    try {
-      localStorage.setItem(STORAGE_KEY, next ? "on" : "off");
-    } catch {
-      // Private mode: the toggle still works for this visit.
-    }
-    applyTheme(next);
-  });
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", init);
-} else {
-  init();
-}
+export default {
+  label: "Halloween Mode",
+  icon: useSymbol("hw-pumpkin", "holiday-toggle__svg"),
+  mount: addDecorations,
+  unmount() {
+    document.querySelectorAll("[data-hw-decor]").forEach((el) => el.remove());
+  },
+};
