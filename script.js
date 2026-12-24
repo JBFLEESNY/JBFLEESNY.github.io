@@ -226,9 +226,9 @@ function buildEscapePlanText() {
   const years = elements.years?.textContent || "0";
   const months = elements.months?.textContent || "0";
   const hours = elements.hours?.textContent || "0";
-  const spooky = document.documentElement.dataset.theme === "halloween" ? "spooky " : "";
+  const flair = { halloween: "spooky ", christmas: "festive " }[document.documentElement.dataset.theme] ?? "";
 
-  return `Here is your ${spooky}daily update for the New York escape plan: ${todayFormatted}. There are only ${days} days left until we escape to Florida! This translates to ${years} years, or ${months} months, or ${hours} hours
+  return `Here is your ${flair}daily update for the New York escape plan: ${todayFormatted}. There are only ${days} days left until we escape to Florida! This translates to ${years} years, or ${months} months, or ${hours} hours
 
 Follow along in real time at: https://jbfleesny.github.io/`;
 }

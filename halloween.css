@@ -1,85 +1,3 @@
-/* ---------- Toggle (visible in both themes) ---------- */
-
-.hw-sprite {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-}
-
-.spooky-toggle {
-  position: fixed;
-  right: max(1rem, env(safe-area-inset-right));
-  bottom: calc(1rem + env(safe-area-inset-bottom));
-  z-index: 60;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.5rem 0.75rem 0.5rem 0.55rem;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 125, 28, 0.55);
-  background: rgba(4, 24, 74, 0.92);
-  color: var(--text-primary);
-  font: 600 0.85rem/1 "Space Grotesk", system-ui, sans-serif;
-  cursor: pointer;
-  box-shadow: 0 12px 28px rgba(2, 10, 30, 0.5);
-  backdrop-filter: blur(8px);
-  transition: transform var(--transition-speed) ease;
-}
-
-.spooky-toggle:hover {
-  transform: translateY(-2px);
-}
-
-.spooky-toggle:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
-
-.spooky-toggle__icon {
-  width: 26px;
-  height: 24px;
-}
-
-.spooky-toggle__switch {
-  position: relative;
-  width: 34px;
-  height: 20px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.22);
-  transition: background var(--transition-speed) ease;
-}
-
-.spooky-toggle__switch::after {
-  content: "";
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: #fff;
-  transition: transform var(--transition-speed) ease;
-}
-
-.spooky-toggle[aria-pressed="true"] .spooky-toggle__switch {
-  background: var(--accent);
-}
-
-.spooky-toggle[aria-pressed="true"] .spooky-toggle__switch::after {
-  transform: translateX(14px);
-}
-
-@media (max-width: 420px) {
-  .spooky-toggle__label {
-    display: none;
-  }
-}
-
-.footer {
-  padding-bottom: 5rem;
-}
-
 /* ---------- Theme ---------- */
 
 :root[data-theme="halloween"] {
@@ -168,7 +86,7 @@
     .isles-schedule__date,
     .isles-schedule__meta,
     .isles-schedule__badge,
-    .spooky-toggle
+    .holiday-toggle
   ) {
   font-family: var(--hw-type);
   font-weight: 400;
@@ -566,7 +484,7 @@
   font-style: italic;
 }
 
-[data-theme="halloween"] .spooky-toggle {
+[data-theme="halloween"] .holiday-toggle {
   background: rgba(26, 17, 10, 0.94);
   border-color: var(--accent);
   box-shadow: 4px 4px 0 var(--hw-ink);
